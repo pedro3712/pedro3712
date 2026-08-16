@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 Sou Pedro Henrique
 
 - 🌱 Atualmente cursando CS
 - 🤯 Aprimorando minha habilidades em C++ e C#
